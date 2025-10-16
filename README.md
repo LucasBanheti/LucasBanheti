@@ -1,4 +1,6 @@
-## Hi there 👋
+## Oi, Brasil 👋
+
+Eu sou o aluno 4 Dev, da escola de programação Edu4Dev e este é meu perfi de desenvolvedor.
 
 <!--
 **LucasBanheti/LucasBanheti** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
